@@ -167,12 +167,7 @@ export default class Toast extends LitElement {
 }
 
 export type ToastPlacement =
-  | 'top-start'
-  | 'top-center'
-  | 'top-end'
-  | 'bottom-start'
-  | 'bottom-center'
-  | 'bottom-end';
+  'top-start' | 'top-center' | 'top-end' | 'bottom-start' | 'bottom-center' | 'bottom-end';
 
 export interface ToastOptions {
   title?: string;

@@ -63,6 +63,12 @@ export default defineConfig(({ mode }) => {
     dev: metaDev,
   }[buildMode];
 
+  if (!meta && mode !== 'main') {
+    return {
+      plugins: [svgLoader({ svgo: false, defaultImport: 'raw' })],
+    };
+  }
+
   if (mode === 'main') {
     /**
      * Generates the main README.md file by replacing placeholders in a template file

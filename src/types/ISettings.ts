@@ -10,13 +10,7 @@ import type { IBookmark } from './IBookmark.ts';
  * - `Manga`: Pages are displayed side-by-side (like a spread), right to left (for traditional manga).
  */
 export type ViewMode =
-  | 'WebComic'
-  | 'FluidLTR'
-  | 'FluidRTL'
-  | 'Vertical'
-  | 'Book'
-  | 'Manga'
-  | 'Gallery';
+  'WebComic' | 'FluidLTR' | 'FluidRTL' | 'Vertical' | 'Book' | 'Manga' | 'Gallery';
 
 /**
  * Defines when the script should automatically start.
